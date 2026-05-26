@@ -1,0 +1,39 @@
+FASE 5 – EVALUACIÓN FINAL POA
+
+PROBLEMA 1
+CLASIFICACIÓN DE COMPROMISO DE CLIENTES
+1. TABLA DE REQUERIMIENTOS
+ENTRADAS:
+- ID del cliente
+- Duración de la sesión en segundos
+- Cantidad de clics realizados
+
+PROCESOS:
+- Almacenar los datos en una matriz
+- Recorrer la matriz usando un ciclo for
+- Evaluar la duración y clics de cada sesión
+- Clasificar el compromiso como Alto, Medio o Bajo
+- Mostrar los resultados finales
+
+SALIDAS:
+- ID del cliente
+- Clasificación del nivel de compromiso
+
+2. EXPLICACIÓN DEL ALGORITMO
+El programa permite clasificar el nivel de compromiso de diferentes clientes a partir de la duración de sus sesiones y la cantidad de clics realizados.
+
+Primero, se crea una matriz llamada “sesiones”, donde se almacenan los datos de cada cliente. Cada fila contiene:
+- ID del cliente
+- Duración de la sesión
+- Cantidad de clics
+
+Luego, se desarrolla una función llamada “clasificar_compromiso”, la cual recibe la duración y cantidad de clics de cada cliente y evalúa las condiciones establecidas en el problema.
+
+La clasificación funciona de la siguiente manera:
+- Si la duración es mayor a 180 segundos y los clics son mayores a 8, la clasificación será “Alto”.
+- Si la duración es menor a 60 segundos o los clics son menores a 3, la clasificación será “Bajo”.
+- En cualquier otro caso, la clasificación será “Medio”.
+
+Después, mediante un ciclo “for”, el programa recorre toda la matriz de sesiones, extrae los datos de cada cliente y llama la función para obtener la clasificación correspondiente.
+
+Finalmente, el sistema imprime un informe mostrando el ID del cliente y su nivel de compromiso.
